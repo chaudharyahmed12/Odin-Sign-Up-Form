@@ -1,0 +1,182 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+
+}
+.left{
+    width: 40%;
+    background-image: url(odin\ leaf.png);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+.logo{
+    position: absolute;
+    top: 170px;
+    width: 100%;
+    background:rgba(0,0,0,.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.logo img{
+    width: 80px;
+    height: auto;
+}
+.logo h1{
+    color: white;
+    font-size: 70px;
+    margin-left: 10px;
+}
+@font-face {
+    font-family: "Norse";
+    src: url("Norse.otf");
+}
+
+.logo h1{
+    font-family: "Norse";
+}
+
+.credit{
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 14px;
+}
+
+.right{
+    width: 60%;
+    background: #f8f8f8;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.top-text{
+ padding: 60px;
+    font-size: 22px;
+    font-weight: bold;
+    line-height: 1.4;
+}
+.top-text p:first-child{
+    margin-bottom: 30px;
+}
+.form-section{
+    background-color: white;
+    padding: 40px 60px;
+    box-shadow: 0 3px 8px rgba(0,0,0,.15);
+}
+.form-section h2{
+    margin-bottom: 30px;
+    color:#333;
+}
+.form-group{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px 40px;
+    
+}
+label{
+    display:block;
+    margin-bottom:5px;
+    font-size:12px;
+    font-weight:bold;
+    letter-spacing:2px;
+    color:#555;
+    text-transform:uppercase;
+}
+input{
+    width:80%;
+    padding:10px;
+    border:1px solid #E5E7EB;
+    border-radius:5px;
+    font-size:16px;
+    outline:none;
+    transition:.3s;
+    line-height: 2;
+    
+}
+
+input:focus{
+
+    border:1px solid royalblue;
+
+    box-shadow:0 0 5px rgba(65,105,225,.4);
+
+}
+input[type="password"]:user-invalid{
+
+    border:2px solid red;
+}
+input[type="password"]:invalid{
+
+    border:2px solid red;
+
+}
+.account{
+
+    margin-top:40px;
+
+}
+.acc{
+
+    background:#596D48;
+
+    color:white;
+
+    border:none;
+
+    padding:15px 55px;
+
+    border-radius:8px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 4px 8px rgba(0,0,0,.25);
+
+}
+
+.acc:hover{
+
+    background:#445535;
+
+}
+.account p{
+
+    margin-top:25px;
+
+    font-size:18px;
+
+}
+.account a{
+
+    color:#596D48;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+.account a:hover{
+
+    text-decoration:underline;
+
+}
